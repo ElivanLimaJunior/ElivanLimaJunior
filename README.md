@@ -14,61 +14,63 @@ Desenvolvendo soluções inteligentes para conectar IA, dados e processos de neg
 
 ## 👨‍💻 Sobre mim
 
-Sou profissional de tecnologia com experiência em **análise de processos, Business Intelligence, automação e desenvolvimento de soluções para negócios**.
+Sou profissional de Tecnologia e Processos, com uma trajetória que conecta Administração, Sistemas, Engenharia de Produção e Tecnologia da Informação.
 
-Atualmente, direciono minha carreira para **Inteligência Artificial aplicada, desenvolvimento de agentes inteligentes e automação de processos**, explorando maneiras de integrar modelos de linguagem, APIs, dados e ferramentas para resolver problemas reais.
+Meu interesse está na interseção entre **Inteligência Artificial, engenharia de dados e automação**, desenvolvendo soluções capazes de transformar desafios operacionais em aplicações tecnológicas úteis e eficientes.
 
-Minha experiência com Power BI, Python, SQL e plataformas de automação me permite combinar visão analítica e conhecimento de processos na construção de soluções tecnológicas.
+Atualmente, direciono meu desenvolvimento profissional para a **arquitetura de soluções de IA**, explorando agentes inteligentes, sistemas multiagentes, modelos de linguagem (LLMs), integração de APIs e automações inteligentes.
 
-Tenho interesse especial em aplicações com IA generativa, sistemas baseados em RAG, agentes capazes de utilizar ferramentas e workflows inteligentes que aumentem a produtividade e reduzam atividades manuais.
+Minha experiência com Business Intelligence, Python, SQL e automação de processos contribui para uma visão que vai além do desenvolvimento: compreender o problema, estruturar a solução, integrar tecnologias e buscar resultados concretos.
 
-Acredito no uso da IA como uma ferramenta de engenharia: não apenas para gerar respostas ou código, mas para desenvolver soluções úteis, confiáveis e sustentáveis.
+Acredito na IA como uma ferramenta de engenharia: não apenas para gerar respostas ou código, mas para construir sistemas úteis, confiáveis, integrados e sustentáveis.
 
 ## 🚀 Áreas de interesse
 
-- Inteligência Artificial aplicada a negócios
-- Desenvolvimento de aplicações com LLMs
-- Engenharia de agentes de IA
-- Automação inteligente de processos
-- RAG e sistemas de consulta a bases de conhecimento
-- Integração de APIs e ferramentas
-- Desenvolvimento assistido por IA
-- Business Intelligence e análise de dados
+- Inteligência Artificial aplicada aos negócios
+- Arquitetura de soluções de IA
+- Desenvolvimento de agentes inteligentes e sistemas multiagentes
+- Aplicações com LLMs e IA generativa
+- RAG e sistemas baseados em bases de conhecimento
+- Automação inteligente e integração de sistemas
+- Engenharia e integração de dados
+- Business Intelligence e Analytics
 
 ## 🛠️ Tecnologias e ferramentas
 
-**Inteligência Artificial**
-- Modelos de linguagem (LLMs) e IA generativa
+**Inteligência Artificial e Agentes**
+- LLMs e IA generativa
 - Engenharia de prompts
 - RAG, embeddings e bancos vetoriais
 - LangChain e LangGraph
 - MCP e integração de ferramentas
 
-**Desenvolvimento**
+**Desenvolvimento e Dados**
 - Python
-- APIs REST
-- Git e GitHub
 - SQL e bancos de dados relacionais
+- APIs REST
 - JavaScript e React
+- Git e GitHub
+- Pandas
 
-**Automação e produtividade**
+**Automação e Integrações**
 - n8n
 - Microsoft Power Automate
 - Integração entre sistemas e serviços
-- Automação de workflows
+- Workflows e automações inteligentes
 
-**Dados e Business Intelligence**
+**Business Intelligence**
 - Power BI
 - Power Query e DAX
 - Excel avançado
-- Pandas
 - Modelagem e análise de dados
 
-*As tecnologias listadas representam áreas de estudo e atuação; o nível de experiência varia conforme a ferramenta.*
+*As tecnologias listadas representam ferramentas de estudo, experimentação e atuação. O nível de experiência varia conforme a tecnologia.*
 
 ## 🎯 Objetivo profissional
 
-Desenvolver soluções de IA que conectem **tecnologia, dados e processos**, transformando oportunidades de automação em aplicações práticas e resultados mensuráveis para as organizações.
+Desenvolver arquiteturas e aplicações de Inteligência Artificial que conectem modelos, agentes, ferramentas, dados e sistemas corporativos.
+
+Meu objetivo é transformar oportunidades de automação em soluções inteligentes, escaláveis e aplicáveis aos desafios reais das organizações.
 
 ---
 
