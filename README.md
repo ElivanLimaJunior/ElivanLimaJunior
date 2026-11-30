@@ -70,7 +70,7 @@ Acredito na IA como uma ferramenta de engenharia: não apenas para gerar respost
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| **Leitor de Placas** | Sistema de visão computacional que reconhece placas brasileiras e automatiza o controle de entradas, saídas e vagas de estacionamento. | Python, YOLOv9, OpenCV, OCR, FastAPI, SQLite |
+| **[Leitor de Placas](https://github.com/ElivanLimaJunior/Leitor-de-Placas)** | Sistema de visão computacional que reconhece placas brasileiras e automatiza o controle de entradas, saídas e vagas de estacionamento. | Python, YOLOv9, OpenCV, OCR, FastAPI, SQLite |
 
 *Novos projetos serão adicionados conforme o desenvolvimento de soluções e experimentos.*
 
