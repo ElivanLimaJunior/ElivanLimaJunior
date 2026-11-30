@@ -66,6 +66,14 @@ Acredito na IA como uma ferramenta de engenharia: não apenas para gerar respost
 
 *As tecnologias listadas representam ferramentas de estudo, experimentação e atuação. O nível de experiência varia conforme a tecnologia.*
 
+## 🧩 Projetos em destaque
+
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| **Leitor de Placas** | Sistema de visão computacional que reconhece placas brasileiras e automatiza o controle de entradas, saídas e vagas de estacionamento. | Python, YOLOv9, OpenCV, OCR, FastAPI, SQLite |
+
+*Novos projetos serão adicionados conforme o desenvolvimento de soluções e experimentos.*
+
 ## 🎯 Objetivo profissional
 
 Desenvolver arquiteturas e aplicações de Inteligência Artificial que conectem modelos, agentes, ferramentas, dados e sistemas corporativos.
